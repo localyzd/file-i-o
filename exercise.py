@@ -16,7 +16,7 @@ def appendRandNumbers():
                 print("not a positive number")
         except ValueError:
             print("not a number")
-    with open('example.txt', 'a') as file:
+    with open('randNumber.txt', 'a') as file:
         while numbers > 0:
             file.write(f"\n{random.randint(0, 1000000)}")
             numbers -= 1
